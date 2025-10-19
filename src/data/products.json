@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "title": "Banana",
+    "price": 1.2,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/f5214071-6d83-4de8-b655-b977809cf880.png",
+    "category": "fruits",
+    "description": "Fresh ripe bananas full of potassium."
+  },
+  {
+    "id": "2",
+    "title": "Apple",
+    "price": 1.0,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/a2415de2-7ff1-4e89-be9b-168ef7819e13.png",
+    "category": "fruits",
+    "description": "Crisp and juicy green apples."
+  },
+  {
+    "id": "3",
+    "title": "Peach",
+    "price": 1.5,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/82c97450-d4bb-49fb-baf2-8b87e3cba835.png",
+    "category": "fruits",
+    "description": "Sweet and aromatic peaches."
+  },
+  {
+    "id": "4",
+    "title": "Orange",
+    "price": 1.3,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/7774efde-6f1a-4ea6-821f-1ecb3b4d34fb.png",
+    "category": "fruits",
+    "description": "Vitamin C-rich oranges with fresh flavor."
+  },
+  {
+    "id": "5",
+    "title": "Chocolate Roll",
+    "price": 2.8,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/0327d79a-c971-4bc8-93ea-f37bdd634192.png",
+    "category": "bakery",
+    "description": "Soft roll filled with rich chocolate cream."
+  },
+  {
+    "id": "6",
+    "title": "Caramel Croissant",
+    "price": 3.2,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/dfb7191c-b8fe-4af0-9e59-c39a47317515.png",
+    "category": "bakery",
+    "description": "Flaky croissant with caramel filling."
+  },
+  {
+    "id": "7",
+    "title": "Apple Strudel",
+    "price": 3.5,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/d8673c9b-4c6d-40ad-a082-acf466e9f992.png",
+    "category": "bakery",
+    "description": "Delicious pastry filled with apple and cinnamon."
+  },
+  {
+    "id": "8",
+    "title": "Blueberry Muffin",
+    "price": 2.5,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/e9de017b-a4a9-4e94-9627-b629138bdabe.png",
+    "category": "bakery",
+    "description": "Soft muffin bursting with blueberries."
+  },
+  {
+    "id": "9",
+    "title": "Coca-Cola",
+    "price": 1.8,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/cb2e1bd8-52fc-42e9-a355-fe87ac4f9681.png",
+    "category": "drinks",
+    "description": "Classic refreshing carbonated drink."
+  },
+  {
+    "id": "10",
+    "title": "Apple Juice",
+    "price": 2.0,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/5e8d571f-11c7-4927-b87e-65d82abb9a4e.png",
+    "category": "drinks",
+    "description": "Natural apple juice with no added sugar."
+  },
+  {
+    "id": "11",
+    "title": "Orange Juice",
+    "price": 2.2,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/ba5dc853-1747-41a3-8f7f-390e6e8a6e67.png",
+    "category": "drinks",
+    "description": "Freshly squeezed orange juice."
+  },
+  {
+    "id": "12",
+    "title": "Mineral Water",
+    "price": 1.0,
+    "image": "https://images.silpo.ua/v2/products/1600x1600/webp/cba3b8ff-59a8-48b8-952a-2e25b629a8e2.png",
+    "category": "drinks",
+    "description": "Pure mineral water for hydration."
+  }
+]
