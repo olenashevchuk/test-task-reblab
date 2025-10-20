@@ -1,73 +1,86 @@
-# React + TypeScript + Vite
+````markdown
+# README.md
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Вимоги до середовища (будь ласка, перевірте ваші версії):
 
-Currently, two official plugins are available:
+- **Node.js** ≥ 22.20.0
+- **npm** ≥ 10.9.3
+- **npx** ≥ 10.9.3
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Встановлення:
 
-## React Compiler
+1. **Клонуйте репозиторій:**
+   ```bash
+   git clone <repository-url>
+   ```
+````
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. **Перейдіть до папки проекту:**
 
-## Expanding the ESLint configuration
+   ```bash
+   cd <project-folder>
+   ```
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+3. **Встановіть залежності:**
+   ```bash
+   npm install
+   ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Запуск проекту:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Додаток буде доступний за адресою: **http://localhost:5173**
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Запуск тестів:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run test
 ```
+
+## Структура проекту:
+
+```
+src/
+├─ components/        # Базові UI компоненти
+├─ data/              # Дані продуктів
+├─ domains/           # Компоненти специфічні для доменів (наприклад, Products)
+├─ pages/             # Сторінки (Home, Product, NotFound)
+├─ store/             # Redux Toolkit slices (та тести для productsSlice)
+└─ types/             # TypeScript типи
+```
+
+## Технології:
+
+- **React 18**
+- **TypeScript**
+- **Redux Toolkit**
+- **CSS Modules**
+- **React Router v6**
+- **Framer Motion**
+- **Jest**
+- **Vite**
+
+## Що було зроблено та скільки часу витрачено:
+
+1. **Перегляд ТЗ, налаштування проекту, встановлення базових бібліотек**  
+   **Час: 1 година**
+
+2. **Створення сторінок та базових компонентів**  
+   **Час: 40 хвилин**
+
+3. **Налаштування глобального стану (ред'юсери, селектори, типізація, рефакторинг) для products та favorites**  
+   **Час: 1.5 години**
+
+4. **Імплементація сторінок, анімацій, підключення отримання даних**  
+   **Час: 1 година**
+
+5. **Імплементація функціоналу "В обране"**  
+   **Час: 20 хвилин**
+
+6. **Тест для productsSlice**  
+   **Час: 30 хвилин**
+
+**Загальний час: ~5 годин 20 хвилин**
