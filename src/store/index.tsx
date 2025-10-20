@@ -1,10 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
 import productsReducer from "./productsSlice";
+import favoriteReducer from "./favoriteSlice";
 import { useDispatch, useSelector } from "react-redux";
 
 export const store = configureStore({
   reducer: {
     products: productsReducer,
+    favorites: favoriteReducer,
   },
 });
 

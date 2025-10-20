@@ -1,17 +1,18 @@
 import { NoDataBox } from "@/components";
 import styles from "./styles.module.css";
 import { type Product, type ProductId } from "@/types";
-import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { useAppSelector } from "@/store";
+import FavoriteProductButton from "../FavoriteProductButton";
 
 interface ProductsListProps {
   data: Product[];
-  favorites?: string[];
 }
 
-const ProductsList = ({ data, favorites }: ProductsListProps) => {
+const ProductsList = ({ data }: ProductsListProps) => {
   const navigate = useNavigate();
-  const [isFavorite, setIsFavorite] = useState(false);
+
+  const favorites = useAppSelector((state) => state.favorites.items);
 
   const redirectToProduct = (id: ProductId) => {
     navigate(`/product/${id}`);
@@ -21,8 +22,6 @@ const ProductsList = ({ data, favorites }: ProductsListProps) => {
     <NoDataBox dataExists={data.length > 0}>
       <div className={styles.grid}>
         {data.map((product: Product) => {
-          // const isFavorite = favorites?.includes(product.id);
-
           return (
             <div
               key={product.id}
@@ -39,23 +38,10 @@ const ProductsList = ({ data, favorites }: ProductsListProps) => {
                   <h3 className={styles.title}>{product.title}</h3>
                   <p className={styles.price}>{product.price} $</p>
                 </div>
-                <button
-                  onClick={() => setIsFavorite(!isFavorite)}
-                  type="button"
-                  className={`${styles.favoriteBtn} ${
-                    isFavorite ? styles.active : ""
-                  }`}
-                >
-                  {isFavorite ? (
-                    <img
-                      src="/icons/heart-filled.svg"
-                      width="20"
-                      alt="Favorite"
-                    />
-                  ) : (
-                    <img src="/icons/heart.svg" width="20" alt="Favorite" />
-                  )}
-                </button>
+                <FavoriteProductButton
+                  productId={product.id}
+                  favorites={favorites}
+                />
               </div>
             </div>
           );
