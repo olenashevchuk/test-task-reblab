@@ -21,31 +21,29 @@ const ProductsList = ({ data }: ProductsListProps) => {
   return (
     <NoDataBox dataExists={data.length > 0}>
       <div className={styles.grid}>
-        {data.map((product: Product) => {
-          return (
-            <div
-              key={product.id}
-              className={styles.card}
-              onClick={() => redirectToProduct(product.id)}
-            >
-              <img
-                src={product.image}
-                alt={product.title}
-                className={styles.image}
-              />
-              <div className={styles.infoWrapper}>
-                <div>
-                  <h3 className={styles.title}>{product.title}</h3>
-                  <p className={styles.price}>{product.price} $</p>
-                </div>
-                <FavoriteProductButton
-                  productId={product.id}
-                  favorites={favorites}
-                />
+        {data.map((product: Product) => (
+          <div
+            key={product.id}
+            className={styles.card}
+            onClick={() => redirectToProduct(product.id)}
+          >
+            <img
+              src={product.image}
+              alt={product.title}
+              className={styles.image}
+            />
+            <div className={styles.infoWrapper}>
+              <div>
+                <h3 className={styles.title}>{product.title}</h3>
+                <p className={styles.price}>{product.price} $</p>
               </div>
+              <FavoriteProductButton
+                productId={product.id}
+                favorites={favorites}
+              />
             </div>
-          );
-        })}
+          </div>
+        ))}
       </div>
     </NoDataBox>
   );
