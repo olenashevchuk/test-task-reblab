@@ -9,7 +9,6 @@ const NotFound = () => {
   };
   return (
     <div className={styles.wrapper}>
-      <div className={styles.icon}>🛑</div>
       <p className={styles.text}>Not found</p>
       <button onClick={backHome}>Back Home</button>
     </div>

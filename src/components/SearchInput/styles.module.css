@@ -1,0 +1,24 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+}
+
+.clearBtn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #888;
+  transition: color 0.2s ease;
+  padding: 0;
+}
+
+.clearBtn:hover {
+  color: unset;
+  background-color: transparent;
+}
